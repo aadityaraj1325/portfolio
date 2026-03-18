@@ -60,6 +60,9 @@ export default {
         md: "calc(var(--radius) - 2px)",
         sm: "calc(var(--radius) - 4px)",
       },
+      boxShadow: {
+        "soft-light": "0 18px 40px -20px rgba(15, 23, 42, 0.2)",
+      },
     },
   },
   plugins: [require("tailwindcss-animate")],

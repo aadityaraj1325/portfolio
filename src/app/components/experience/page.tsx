@@ -16,7 +16,7 @@ function Experience() {
       <div className="flex justify-center mb-20 lg:mb-32">
         <div className="flex items-center">
           <span className="w-24 h-[2px] bg-gradient-to-r from-transparent to-red-600"></span>
-          <span className="bg-[#050505] border border-red-600/30 w-fit text-white p-3 px-8 text-2xl font-bold rounded-full shadow-[0_0_20px_rgba(220,38,38,0.2)]">
+          <span className="bg-white border border-red-600/30 w-fit text-slate-900 dark:bg-[#050505] dark:text-white p-3 px-8 text-2xl font-bold rounded-full shadow-[0_0_20px_rgba(220,38,38,0.2)]">
             Professional Journey
           </span>
           <span className="w-24 h-[2px] bg-gradient-to-l from-transparent to-red-600"></span>
@@ -35,7 +35,7 @@ function Experience() {
                   className={`flex flex-col md:flex-row items-center gap-8 ${index % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"}`}
                 >
                   {/* Timeline Dot */}
-                  <div className="absolute left-4 md:left-1/2 md:-translate-x-1/2 top-0 w-10 h-10 rounded-xl bg-[#050505] border-2 border-red-600 flex items-center justify-center z-10 shadow-[0_0_15px_rgba(220,38,38,0.5)]">
+                  <div className="absolute left-4 md:left-1/2 md:-translate-x-1/2 top-0 w-10 h-10 rounded-xl bg-white dark:bg-[#050505] border-2 border-red-600 flex items-center justify-center z-10 shadow-[0_0_15px_rgba(220,38,38,0.5)]">
                     <BsPersonWorkspace className="text-red-600 w-5 h-5" />
                   </div>
 
@@ -43,7 +43,7 @@ function Experience() {
                   <div
                     className={`w-full md:w-1/2 flex ${index % 2 === 0 ? "md:justify-end" : "md:justify-start"}`}
                   >
-                    <div className="bg-white/5 backdrop-blur-sm border border-white/10 px-4 py-2 rounded-full flex items-center gap-2 text-slate-400 text-sm font-medium">
+                    <div className="bg-white backdrop-blur-sm border border-slate-200 dark:bg-white/5 dark:border-white/10 px-4 py-2 rounded-full flex items-center gap-2 text-slate-600 dark:text-slate-400 text-sm font-medium shadow-sm dark:shadow-none">
                       <Calendar className="w-4 h-4 text-red-600" />
                       {exp.duration}
                     </div>
@@ -53,10 +53,10 @@ function Experience() {
                   <div
                     className={`w-full md:w-1/2 ${index % 2 === 0 ? "md:text-left" : "md:text-left"}`}
                   >
-                    <div className="group relative p-8 rounded-3xl border border-white/10 bg-white/[0.02] backdrop-blur-md hover:border-red-600/50 transition-all duration-500 shadow-xl hover:shadow-red-600/10">
+                    <div className="group relative p-8 rounded-3xl border border-slate-200 bg-white/90 dark:border-white/10 dark:bg-white/[0.02] backdrop-blur-md hover:border-red-600/50 transition-all duration-500 shadow-soft-light dark:shadow-xl hover:shadow-red-600/10">
                       <div className="flex flex-col gap-4">
                         <div className="flex flex-col gap-1">
-                          <h3 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-400">
+                          <h3 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-600 dark:from-white dark:to-slate-400">
                             {exp.title}
                           </h3>
                           <div className="flex items-center gap-2 text-red-500 font-semibold">
@@ -72,7 +72,7 @@ function Experience() {
                               className="flex gap-3 items-start group/item"
                             >
                               <ChevronRight className="w-4 h-4 text-red-600 mt-1 shrink-0 group-hover/item:translate-x-1 transition-transform" />
-                              <p className="text-slate-400 text-sm lg:text-base leading-relaxed group-hover/item:text-slate-200 transition-colors">
+                              <p className="text-slate-600 dark:text-slate-400 text-sm lg:text-base leading-relaxed group-hover/item:text-slate-800 dark:group-hover/item:text-slate-200 transition-colors">
                                 {detail}
                               </p>
                             </div>

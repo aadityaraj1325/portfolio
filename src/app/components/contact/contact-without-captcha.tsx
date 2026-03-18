@@ -41,7 +41,7 @@ const ContactWithoutCaptcha = () => {
     const options = {
       publicKey: process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY ?? "",
     };
-
+    
     const templateParams = {
       from_name: input.name,
       email: input.email,

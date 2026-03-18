@@ -64,7 +64,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
         }}
       />
 
-      <Card className="relative flex flex-col h-full justify-between border border-white/10 bg-[#050505]/20 backdrop-blur-xl rounded-2xl shadow-2xl overflow-hidden transition-all duration-500 hover:border-red-600/50 hover:shadow-red-600/10">
+      <Card className="relative flex flex-col h-full justify-between border border-slate-200 bg-white/90 dark:border-white/10 dark:bg-[#050505]/20 backdrop-blur-xl rounded-2xl shadow-soft-light dark:shadow-2xl overflow-hidden transition-all duration-500 hover:border-red-600/50 hover:shadow-red-600/10">
         <div className="flex-1">
           <div className="relative overflow-hidden aspect-video">
             {project.videos?.[0] ? (
@@ -94,7 +94,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             )}
 
             {/* Overlay Gradient */}
-            <div className="absolute inset-0 bg-gradient-to-t from-[#050505] to-transparent opacity-80" />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent opacity-60 dark:from-[#050505] dark:opacity-80" />
 
             {isNewProject(project.date) && (
               <div className="absolute top-4 right-4 bg-gradient-to-r from-red-600 to-red-900 text-white px-3 py-1 rounded-full flex items-center gap-1.5 shadow-lg animate-pulse z-10 border border-white/10">
@@ -111,7 +111,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
               href={`/projects/${project.id}`}
               className="group/title inline-block"
             >
-              <CardTitle className="text-2xl font-bold text-white group-hover/title:text-red-500 transition-colors flex items-center gap-2 tracking-tight">
+              <CardTitle className="text-2xl font-bold text-slate-900 dark:text-white group-hover/title:text-red-500 transition-colors flex items-center gap-2 tracking-tight">
                 {project.name}
                 <ExternalLink className="w-4 h-4 opacity-0 -translate-y-1 translate-x-1 group-hover/title:opacity-100 group-hover/title:translate-y-0 group-hover/title:translate-x-0 transition-all text-red-500" />
               </CardTitle>
@@ -119,14 +119,14 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
           </CardHeader>
 
           <CardContent className="px-6">
-            <p className="text-slate-400 line-clamp-2 text-sm mb-6 leading-relaxed font-medium italic">
+            <p className="text-slate-600 dark:text-slate-400 line-clamp-2 text-sm mb-6 leading-relaxed font-medium italic">
               {project.description}
             </p>
             <div className="flex flex-wrap gap-2">
               {visibleTools.map((tool, index) => (
                 <span
                   key={index}
-                  className="px-3 py-1 text-[11px] font-bold bg-white/5 border border-white/10 text-slate-400 rounded-lg hover:bg-red-500/10 hover:border-red-500/30 hover:text-red-500 transition-all duration-300"
+                  className="px-3 py-1 text-[11px] font-bold bg-slate-100 border border-slate-200 text-slate-600 dark:bg-white/5 dark:border-white/10 dark:text-slate-400 rounded-lg hover:bg-red-500/10 hover:border-red-500/30 hover:text-red-500 transition-all duration-300"
                 >
                   {tool}
                 </span>
@@ -155,7 +155,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             <Button
               className={`w-full h-11 rounded-xl text-xs font-bold uppercase tracking-widest transition-all duration-300 flex items-center justify-center gap-2 border border-white/10 ${
                 project.demo
-                  ? "bg-white/5 hover:bg-red-600 text-white hover:border-red-500 shadow-xl hover:shadow-red-600/20"
+                  ? "bg-slate-100 border-slate-200 text-slate-900 hover:bg-red-600 hover:text-white hover:border-red-500 shadow-sm dark:bg-white/5 dark:border-white/10 dark:text-white dark:shadow-xl hover:shadow-red-600/20"
                   : "bg-white/2 text-slate-800 cursor-not-allowed border-none"
               }`}
               disabled={!project.demo}
@@ -168,7 +168,7 @@ const ProjectCard = ({ project }: ProjectCardProps) => {
             <Button
               className={`w-full h-11 rounded-xl text-xs font-bold uppercase tracking-widest transition-all duration-300 flex items-center justify-center gap-2 border border-white/10 ${
                 project.code
-                  ? "bg-white/5 hover:bg-red-950 text-white hover:border-red-800 shadow-xl hover:shadow-red-950/20"
+                  ? "bg-slate-100 border-slate-200 text-slate-900 hover:bg-red-950 hover:text-white hover:border-red-800 shadow-sm dark:bg-white/5 dark:border-white/10 dark:text-white dark:shadow-xl hover:shadow-red-950/20"
                   : "bg-white/2 text-slate-800 cursor-not-allowed border-none"
               }`}
               disabled={!project.code}

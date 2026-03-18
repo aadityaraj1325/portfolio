@@ -17,7 +17,7 @@ const Projects = () => {
       <div className="flex justify-center mb-20 lg:mb-32">
         <div className="flex items-center">
           <span className="w-24 h-[2px] bg-gradient-to-r from-transparent to-red-600"></span>
-          <span className="bg-[#050505] border border-red-600/30 w-fit text-white p-3 px-8 text-2xl font-bold rounded-full shadow-[0_0_20px_rgba(220,38,38,0.2)]">
+          <span className="bg-white dark:bg-[#050505] border border-red-600/30 w-fit text-slate-900 dark:text-white p-3 px-8 text-2xl font-bold rounded-full shadow-[0_0_20px_rgba(220,38,38,0.2)]">
             Projects Showcase
           </span>
           <span className="w-24 h-[2px] bg-gradient-to-l from-transparent to-red-600"></span>
@@ -30,13 +30,13 @@ const Projects = () => {
             <p className="text-red-500 text-sm font-bold uppercase tracking-[0.4em] mb-4">
               Portfolio
             </p>
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-white leading-tight tracking-tighter">
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 dark:text-white leading-tight tracking-tighter">
               Featured{" "}
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-red-800">
                 Creations
               </span>
             </h2>
-            <p className="mt-6 max-w-2xl text-slate-400 text-lg leading-relaxed font-medium mx-auto">
+            <p className="mt-6 max-w-2xl text-slate-600 dark:text-slate-400 text-lg leading-relaxed font-medium mx-auto">
               A selection of high-impact digital solutions, built with focus on
               scalability, performance, and exceptional user experience.
             </p>

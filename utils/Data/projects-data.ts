@@ -12,7 +12,7 @@ export const projectsData = [
       "Joblib"
     ],
     role: "AI / Backend Developer",
-    code: "",
+    code: "https://github.com/aadityaraj1325/AI-Powered-Medical-Prediction",
     demo: "",
     date: "October 2025",
     images: ["/assets/projects/medical/medical.png"],
@@ -42,7 +42,7 @@ export const projectsData = [
       "Nodemailer"
     ],
     role: "Full-Stack Developer",
-    code: "",
+    code: "https://github.com/aadityaraj1325/Digital-online-coupon-Organizer",
     demo: "",
     date: "September 2025",
     images: ["/assets/projects/cuppu/cuppu.png"],
@@ -73,7 +73,7 @@ export const projectsData = [
       "REST APIs"
     ],
     role: "Full-Stack Developer",
-    code: "",
+    code: "https://github.com/aadityaraj1325/Electrical-power-agriculture",
     demo: "",
     date: "March 2025",
     images: ["/assets/projects/agrogrid/agrogrid.png"],

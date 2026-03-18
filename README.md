@@ -8,7 +8,7 @@ This site showcases my journey, skills, internships, and projects — wrapped in
 
 ## 🚀 Live Demo
 
-🔗 [Visit Portfolio Website](https://github.com/aaniket21/portfolio_website)
+🔗 [Visit Portfolio Website](https://github.com/aadityaraj1325/portfolio?tab=readme-ov-file)
 
 ---
 
@@ -21,8 +21,8 @@ I'm **Aditya Raj**, a passionate Full-Stack Developer specializing in:
 - **Databases**: PostgreSQL, MongoDB, Prisma
 - **Tools**: Git, GitHub, Linux, Postman
 
-📧 [aniket.kr2103@gmail.com](mailto:aniket.kr2103@gmail.com)  
-🔗 [LinkedIn](https://linkedin.com/in/aaniket21) · [GitHub](https://github.com/aaniket21)
+📧 [aniket.kr2103@gmail.com](mailto:adityaraj76666@gmail.com)  
+🔗 [LinkedIn](www.linkedin.com/in/adiii1325) · [GitHub](https://github.com/aadityaraj1325)
 
 ---
 
@@ -93,7 +93,7 @@ portfolio_website/
 ### 1. Clone this repo
 
 ```bash
-git clone https://github.com/aaniket21/portfolio_website.git
+git clone https://github.com/aadityaraj1325/portfolio?tab=readme-ov-file
 cd portfolio_website
 ```
 
@@ -162,6 +162,6 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 Got a project in mind or just want to say hi?
 
-📧 [aniket.kr2103@gmail.com](mailto:aniket.kr2103@gmail.com)  
-🔗 [linkedin.com/in/aaniket21](https://linkedin.com/in/aaniket21)  
-🐙 [github.com/aaniket21](https://github.com/aaniket21)
+📧 [adityaraj76666@gmail.com](mailto:adityaraj76666@gmail.com)  
+🔗 [linkedin.com/in/adiii1325](www.linkedin.com/in/adiii1325)  
+🐙 [github.com/aadityaraj1325](https://github.com/aadityaraj1325)

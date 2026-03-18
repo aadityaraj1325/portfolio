@@ -10,7 +10,7 @@ const SkillItem = ({ skill }: { skill: string }) => {
 
   return (
     <div className="mx-4 my-4 group">
-      <div className="relative px-8 py-6 rounded-2xl border border-white/5 bg-white/[0.02] backdrop-blur-3xl transition-all duration-500 hover:border-red-500/30 hover:bg-white/[0.05] flex items-center gap-4 shadow-xl">
+      <div className="relative px-8 py-6 rounded-2xl border border-slate-200 bg-white/90 dark:border-white/5 dark:bg-white/[0.02] backdrop-blur-3xl transition-all duration-500 hover:border-red-500/30 hover:bg-white dark:hover:bg-white/[0.05] flex items-center gap-4 shadow-soft-light dark:shadow-xl">
         <div
           className="text-3xl transition-all duration-500 group-hover:scale-110 group-hover:drop-shadow-[0_0_10px_var(--icon-color)]"
           style={{ "--icon-color": color } as React.CSSProperties}
@@ -18,7 +18,7 @@ const SkillItem = ({ skill }: { skill: string }) => {
           <Icon style={{ color: color }} />
         </div>
         <div className="flex flex-col">
-          <span className="text-sm font-bold text-white tracking-wide uppercase group-hover:text-red-500 transition-colors">
+          <span className="text-sm font-bold text-slate-900 dark:text-white tracking-wide uppercase group-hover:text-red-500 transition-colors">
             {skill}
           </span>
           <span className="text-[10px] text-slate-500 font-medium uppercase tracking-tighter">
@@ -56,7 +56,7 @@ function Skills() {
                 </span>
                 <span className="w-8 h-[1px] bg-red-500/50"></span>
               </div>
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-white tracking-tighter text-center">
+              <h2 className="text-4xl md:text-5xl lg:text-6xl font-black text-slate-900 dark:text-white tracking-tighter text-center">
                 The{" "}
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-red-800">
                   Tech Stack

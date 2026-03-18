@@ -12,16 +12,28 @@
   }
 }
 
-body {
+
+html.dark body {
   background-color: #050505;
   color: #ffffff;
-}
-
-body {
   background-image: radial-gradient(
     circle at 50% -20%,
     #450a0a 0%,
     #050505 80%
+  );
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+}
+
+html:not(.dark) body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  background-image: radial-gradient(
+    circle at 50% -20%,
+    rgba(239, 68, 68, 0.08) 0%,
+    #f8fafc 70%
   );
   background-repeat: no-repeat;
   background-size: cover;
@@ -126,6 +138,37 @@ body {
   body {
     @apply bg-background text-foreground;
   }
+}
+
+body,
+main,
+nav,
+section,
+footer,
+header,
+article,
+button,
+a,
+input,
+textarea,
+select,
+svg,
+span,
+div,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  transition-property: background-color, color, border-color, fill, stroke, box-shadow;
+  transition-duration: 300ms;
+  transition-timing-function: ease;
+}
+
+body.light-theme .name {
+  text-shadow: 0 0 4px rgba(239, 68, 68, 0.2);
 }
 .name {
   transition: all 0.3s ease;
