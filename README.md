@@ -21,8 +21,8 @@ I'm **Aditya Raj**, a passionate Full-Stack Developer specializing in:
 - **Databases**: PostgreSQL, MongoDB, Prisma
 - **Tools**: Git, GitHub, Linux, Postman
 
-📧 [aniket.kr2103@gmail.com](mailto:adityaraj76666@gmail.com)  
-🔗 [LinkedIn](www.linkedin.com/in/adiii1325) · [GitHub](https://github.com/aadityaraj1325)
+📧 [adityaraj76666@gmail.com](mailto:adityaraj76666@gmail.com)  
+🔗 [LinkedIn](https://www.linkedin.com/in/adiii1325/) · [GitHub](https://github.com/adityaraj76666)
 
 ---
 
@@ -163,5 +163,5 @@ This project is open-source and available under the [MIT License](LICENSE).
 Got a project in mind or just want to say hi?
 
 📧 [adityaraj76666@gmail.com](mailto:adityaraj76666@gmail.com)  
-🔗 [linkedin.com/in/adiii1325](www.linkedin.com/in/adiii1325)  
+🔗 [linkedin.com/in/adiii1325](https://www.linkedin.com/in/adiii1325/)  
 🐙 [github.com/aadityaraj1325](https://github.com/aadityaraj1325)
